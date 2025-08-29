@@ -1,0 +1,3 @@
+Python is fun!
+I love learning about files.
+Let's modify this text.
